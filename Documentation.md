@@ -49,8 +49,11 @@ If the ESPCAM loses power, re-run the **third** code cell, and last code cell. S
 Once you collect data, set the epochs to `10` and hit train. After a while, you will have a trained module and live execution testing! After you are happy with the model, select save model. A file should appear, something like `my_model.pth`. This will be the module you use in the script, so keep track!    
 
 ## Script
-
-Coming soon !
+Teams will create a script to process an image. Follow the example.py script. The main code you will change:   
+1. `torch.load('model.pth')` will need to be changed to the model file that you saved from the training script.   
+2. `def handler(image):` function is where you will mainly work. It's up to you what you want to send back based on the results of the model, but an easy way to do it is send the integer that matches with the category as defined in the array you trained. Meaning, if you trained with `CATEGORIES = ['hello
+,'goodbye']`, a `0` would signal `hello` and a `1` would signal `goodbye`.    
+3. Change to your team name in `client = JetsonWSClient.JetsonClient(handler, 'Team Name')`. **IMPORTANT: Make sure the team name matches that of your team name in the `Enes100.begin()` statement on your Arduino code**
 
 ## Questions, Comments, Concerns 
 Send an email to your UTF, or to jstone14@terpmail.umd.edu for any bugs, suggestions, questions, comments, concerns, etc. 
