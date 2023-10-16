@@ -35,7 +35,9 @@ A call to this function will:
 3. VS will send that picture to the Jetson   
 4. Jetson will process this image using a pre-trained model (see below ESPCAM Training Module) as defined in the Python script teams will write (see below for script creation specs).
 5. Jetson will return an **integer** prediction back to VS.   
-6. VS will send this prediction back to the OTV.    
+6. VS will send this prediction back to the OTV.  
+
+In order for the whole system to work, you must run the script on the Jetson as you perform the mission. Use launch a terminal in the Jupyter Notebook and run `python3 example.py`   
 
 ### Important:
 The ESP32 Cam Mission Module will **replace** your WiFi module. It has the same functionalities and such.    
