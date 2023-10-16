@@ -17,7 +17,7 @@ Each team will receive a Jetson Nano to use for their mission. It will be used b
 2. Login with u: Jetson p: Jetson   
 3. Each team will create their own code base. Use the command `enes100ml mission` in the terminal   
 4. Enter your team name and section. You have now created your code base.
-5. To re-access this later, run the same command and enter the same name and section. **Make sure name and section is something you will remember**. If you forget, type `ls ~/ML4ALL/mount_points/` and see if your directory is there.   
+5. To re-access this later, run the same command and enter the same name and section. **Make sure name and section is something you will remember**. If you forget, type `enes100ml list` and see if your directory is there.   
 6. You have now set up your code base!    
 
 There will be 5 files:
