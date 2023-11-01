@@ -10,7 +10,8 @@ Machine learning in ENES100 will be performed through the following devices:
 ### NVIDIA Jetson Nano
 Each team will receive a Jetson Nano to use for their mission. It will be used both to train a model, and execute the model live during mission runs. You will create a Python script and run it. Details for script specs are below.   
 
-**Getting started**:           
+**Getting started**:    
+Instructions found in slide form here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing           
 1. SSH into the Jetson Nano using PuTTY. Use the IP on the OLED.     
 2. Login with u: Jetson p: Jetson    
 3. Each team will create their own code base. Use the command `enes100ml mission` in the terminal    
@@ -26,6 +27,8 @@ There will be 5 files:
 5. JetsonWSClient.py: do not touch this plz    
 
 ### ESP32 Cam Mission Module
+Step by Step guide coming soon !   
+**IMPORTANT NOTE**: These cams are NOT CURRENTLY WORKING :( bug has been identified and is being quickly fixed. Should be in order ASAP.     
 There will be a set of ESP32 Cam mission modules available in each lab. Teams will use this during their mission to make a machine learning prediction using the getPrediction() function (see Library).   
 A call to this function will:   
 1. Take a picture using the ESP32's Camera   
@@ -41,10 +44,7 @@ In order for the whole system to work, you must run the script on the Jetson as 
 The ESP32 Cam Mission Module will **replace** your WiFi module. It has the same functionalities and such.    
 
 ### ESP32 Cam Training Module
-The training module will be used to collect data and train a model.   
-Power the camera using the 5V and GND pins.      
-If the ESPCAM loses power, re-run the **third** code cell, and last code cell. See specifics on the notebook.   
-Once you collect data, set the epochs to `10` and hit train. After a while, you will have a trained module and live execution testing! After you are happy with the model, select save model. A file should appear, something like `my_model.pth`. This will be the module you use in the script, so keep track!    
+See Training Module step-by-step guide here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing
 
 ## Script
 Teams will create a script to process an image. Follow the example.py script. The main code you will change:   
