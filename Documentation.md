@@ -8,7 +8,25 @@ Machine learning in ENES100 will be performed through the following devices:
 3. ESP32 CAM Training Module   
 
 ### NVIDIA Jetson Nano
-Each team will receive a Jetson Nano to use for their mission. It will be used both to train a model, and execute the model live during mission runs. You will create a Python script and run it. Details for script specs are below.   
+Each team will receive a Jetson Nano to use for their mission. It will be used both to train a model, and execute the model live during mission runs. You will create a Python script and run it. Details for script specs are below. Work will be done in a Jupyter Notebook (JNB), per instructions below.   
+
+#### List of Commands   
+The following commands can be used in the Jetson command line terminal.    
+**Note**: These **cannot** be run inside the JNB container (i.e. they can't be run after an `enes100ml mission` call. If you are in the JNB container, run `exit` to exit the container to run these commands. When you first SSH into the Jetson, you will **not** be in the container, so these commands are fair game.    
+     
+1. `enes100ml` starts Jupyter Notebook (JNB) with **lesson material**.
+2. `enes100ml mission` starts JNB with **mission material**.
+Options for the above commands - optionally put these **after** the above :
+* `nogit` skips the automatic git update. Recommended you **don't use this command** unless you are having issues with the automatic update.     
+* `save` zips all student files and places the zip on the Jeton's home directory. Use scp to get the file onto personal computer. Example: `scp jetbot@<IP_ADDR_OF_JETSON>:/home/jetbot/backup_name_section.zip C:/Users/user_name/Desktop`     
+* `update` automatically updates code in student code base with code from global code base. Use this whenever there is a critical update that needs to be  implemented into student code bases. **IMPORTANT: THIS WILL OVERWRITE DATA! USE THE `save` COMMAND BEFORE RUNNING THIS!!!!!**     
+* Note: the `save` and `update` commands DO NOT launch the container. They JUST save and update.    
+3. `enes100ml list` lists current student codebase names. Use this if you forget yours 😅      
+4. `enes100ml wifi`: run with options     
+* `enes100ml wifi show` displays current WiFi connection    
+* `enes100ml wifi con <ID>` connects to a Vision System network specified by ID.    
+Valid runs of this command are `enes100ml wifi con 1116` and `enes100ml wifi con 1215`. **any other ID will not work**.    
+
 
 **Getting started**:    
 Instructions found in slide form here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing           
