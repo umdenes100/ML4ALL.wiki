@@ -18,7 +18,8 @@ The following commands can be used in the Jetson command line terminal.
 2. `enes100ml mission` starts JNB with **mission material**.
 Options for the above commands - optionally put these **after** the above :
 * `nogit` skips the automatic git update. Recommended you **don't use this command** unless you are having issues with the automatic update.     
-* `save` zips all student files and places the zip on the Jeton's home directory. Use scp on your personal computer to get the file onto personal computer. Example (windows): `scp jetbot@<IP_ADDR_OF_JETSON>:/home/jetbot/backup_name_section.zip C:/Users/user_name/Desktop`     
+* `save` zips all student files and places the zip on the Jeton's home directory. Use scp on your personal computer to get the file onto personal computer. Example (windows): `scp jetbot@<IP_ADDR_OF_JETSON>:/home/jetbot/backup_name_section.zip C:/Users/user_name/Desktop`    
+Or, use [WinSCP](https://winscp.net/eng/index.php)      
 * `update` automatically updates code in student code base with code from global code base. Use this whenever there is a critical update that needs to be  implemented into student code bases. **IMPORTANT: THIS WILL OVERWRITE DATA! USE THE `save` COMMAND BEFORE RUNNING THIS!!!!!**     
 * Note: the `save` and `update` commands DO NOT launch the container. They JUST save and update.    
 3. `enes100ml list` lists current student codebase names. Use this if you forget yours 😅      
