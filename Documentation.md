@@ -25,6 +25,7 @@ Or, use [WinSCP](https://winscp.net/eng/index.php)
 3. `enes100ml list` lists current student codebase names. Use this if you forget yours 😅      
 4. `enes100ml wifi`: run with options     
 * `enes100ml wifi show` displays current WiFi connection as well as current IP address   
+![image](https://github.com/umdenes100/ML4ALL/assets/99224714/904e1fe6-bf24-45a2-b63a-d6696f42cd50)
 * `enes100ml wifi show all` displays current WiFi connection as well as all available wifi connections     
 * `enes100ml wifi con <ID>` connects to a Vision System network specified by ID.    
 Valid runs of this command are `enes100ml wifi con 1116` and `enes100ml wifi con 1215`. **any other ID will not work**.    
