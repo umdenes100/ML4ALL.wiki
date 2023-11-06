@@ -32,6 +32,7 @@ Or, use [WinSCP](https://winscp.net/eng/index.php)
 * `enes100ml wifi show all` displays current WiFi connection as well as all available wifi connections     
 * `enes100ml wifi con <ID>` connects to a Vision System network specified by ID.    
 Valid runs of this command are `enes100ml wifi con 1116` and `enes100ml wifi con 1215`. **any other ID will not work**.    
+* `enes100ml wifi con down` disconnects from all networks. Use this to "restart" wifi adapter.      
 
 
 **Getting started**:    
