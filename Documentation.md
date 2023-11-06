@@ -7,6 +7,9 @@ Machine learning in ENES100 will be performed through the following devices:
 2. ESP32 CAM Mission Module   
 3. ESP32 CAM Training Module   
 
+## Debugging Guide
+https://docs.google.com/presentation/d/1aX6zoHvju_qiW5fCwzyI1HK3KMPYRU9Obg94iD1N0wk/edit?usp=sharing
+
 ### NVIDIA Jetson Nano
 Each team will receive a Jetson Nano to use for their mission. It will be used both to train a model, and execute the model live during mission runs. You will create a Python script and run it. Details for script specs are below. Work will be done in a Jupyter Notebook (JNB), per instructions below.   
 
