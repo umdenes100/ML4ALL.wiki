@@ -38,7 +38,7 @@ Valid runs of this command are `enes100ml wifi con 1116` and `enes100ml wifi con
 **Getting started**:    
 Instructions found in slide form here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing           
 1. SSH into the Jetson Nano using PuTTY. Use the IP on the OLED.     
-2. Login with u: Jetson p: Jetson    
+2. Login with u: jetson p: jetson    
 3. Each team will create their own code base. Use the command `enes100ml mission` in the terminal    
 4. Enter your team name and section. You have now created your code base.        
 5. To re-access this later, run the same command and enter the same name and section. **Make sure name and section is something you will remember**. If you forget, type `enes100ml list` and see if your directory is there.    
