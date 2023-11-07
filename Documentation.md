@@ -8,7 +8,7 @@ Machine learning in ENES100 will be performed through the following devices:
 3. ESP32 CAM Training Module   
 
 ## Debugging Guide
-https://docs.google.com/presentation/d/1aX6zoHvju_qiW5fCwzyI1HK3KMPYRU9Obg94iD1N0wk/edit?usp=sharing
+https://docs.google.com/presentation/d/1qkfA7o0e3gm2R0QwMjUJ3AYuaotdTiDqKobu6C8LMw8/edit?usp=sharing    
 
 ### NVIDIA Jetson Nano
 Each team will receive a Jetson Nano to use for their mission. It will be used both to train a model, and execute the model live during mission runs. You will create a Python script and run it. Details for script specs are below. Work will be done in a Jupyter Notebook (JNB), per instructions below.   
@@ -36,7 +36,7 @@ Valid runs of this command are `enes100ml wifi con 1116` and `enes100ml wifi con
 
 
 **Getting started**:    
-Instructions found in slide form here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing           
+Instructions found in slide form here: https://docs.google.com/presentation/d/1g6nKM-r-1HrW16d0kVVTt5tLGeQEGb5v12X3qameKPg/edit?usp=sharing    
 1. SSH into the Jetson Nano using PuTTY. Use the IP on the OLED.     
 2. Login with u: jetson p: jetson    
 3. Each team will create their own code base. Use the command `enes100ml mission` in the terminal    
@@ -52,8 +52,7 @@ There will be 5 files:
 5. JetsonWSClient.py: do not touch this plz    
 
 ### ESP32 Cam Mission Module
-Step by Step guide coming soon !   
-**IMPORTANT NOTE**: These cams are NOT CURRENTLY WORKING :( bug has been identified and is being quickly fixed. Should be in order ASAP.     
+Step by Step guide coming soon !          
 There will be a set of ESP32 Cam mission modules available in each lab. Teams will use this during their mission to make a machine learning prediction using the getPrediction() function (see Library).   
 A call to this function will:   
 1. Take a picture using the ESP32's Camera   
@@ -69,7 +68,7 @@ In order for the whole system to work, you must run the script on the Jetson as 
 The ESP32 Cam Mission Module will **replace** your WiFi module. It has the same functionalities and such.    
 
 ### ESP32 Cam Training Module
-See Training Module step-by-step guide here: https://docs.google.com/presentation/d/1zYhpm7RvNWcr-hNsCyXo_P70sWVKiUsyeaXvibUbuLo/edit?usp=sharing
+See Training Module step-by-step guide here: https://docs.google.com/presentation/d/1g6nKM-r-1HrW16d0kVVTt5tLGeQEGb5v12X3qameKPg/edit?usp=sharing
 
 ## Script
 Teams will create a script to process an image. Follow the example.py script. The main code you will change:   
