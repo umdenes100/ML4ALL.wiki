@@ -1,5 +1,11 @@
 # Hello and welcome to Fall 2023 ENES100 Machine Learning documentation💯
 
+# IMPORTANT UPDATES FOUND HERE:
+
+## 11 / 14 UPDATES
+
+https://docs.google.com/presentation/d/1B_9l-3GwKPFncMQJkWQAMJxx-PyQGbe8R9ZnoeHaWEo/edit?usp=sharing
+
 ## System Overview
 
 Machine learning in ENES100 will be performed through the following devices:   
